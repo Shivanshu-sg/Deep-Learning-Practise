@@ -7,6 +7,7 @@ A personal repository for my deep learning learnings, paper implementations, and
 | Notebook / File | Topic | Description |
 | :--- | :--- | :--- |
 | [Pretraining_GPT.ipynb](./Pretraining_GPT.ipynb) | Language Modeling / Transformers | Pretraining a GPT-2 model from scratch using Hugging Face `transformers`, `datasets`, and `Trainer` on `bookcorpus_small_compact_512`. |
+| [Tokenizer.ipynb](./Tokenizer.ipynb) | Tokenization | Training a custom BPE tokenizer from scratch using Hugging Face `tokenizers` on `bookcorpus_small_compact_512`. |
 
 ## Tech Stack
 
