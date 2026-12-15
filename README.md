@@ -6,12 +6,13 @@ A personal repository for my deep learning learnings, paper implementations, and
 
 | Notebook / File | Topic | Description |
 | :--- | :--- | :--- |
-| [Pretraining_GPT.ipynb](./Pretraining_GPT.ipynb) | Language Modeling / Transformers | Pretraining a GPT-2 model from scratch using Hugging Face `transformers`, `datasets`, and `Trainer` on `bookcorpus_small_compact_512`. |
-| [Tokenizer.ipynb](./Tokenizer.ipynb) | Tokenization | Training a custom BPE tokenizer from scratch using Hugging Face `tokenizers` on `bookcorpus_small_compact_512`. |
+| [NLP/Pretraining_GPT.ipynb](./NLP/Pretraining_GPT.ipynb) | Language Modeling / Transformers | Pretraining a GPT-2 model from scratch using Hugging Face `transformers`, `datasets`, and `Trainer` on `bookcorpus_small_compact_512`. |
+| [NLP/Tokenizer.ipynb](./NLP/Tokenizer.ipynb) | Tokenization | Training a custom BPE tokenizer from scratch using Hugging Face `tokenizers` on `bookcorpus_small_compact_512`. |
+| [NLP/Continual_Pretraining.ipynb](./NLP/Continual_Pretraining.ipynb) | Continual Pretraining / LoRA | Continual pretraining of a Llama model on a Hindi dataset using LoRA (`peft`), Hugging Face `transformers`, `datasets`, and `Trainer`. |
 
 ## Tech Stack
 
-- **Frameworks:** PyTorch, Hugging Face (`transformers`, `datasets`)
+- **Frameworks:** PyTorch, Hugging Face (`transformers`, `datasets`, `tokenizers`, `peft`)
 - **Experiment Tracking:** Weights & Biases (`wandb`)
 - **Data & Visualization:** NumPy, Pandas, Matplotlib
 
